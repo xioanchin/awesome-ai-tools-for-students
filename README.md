@@ -47,6 +47,9 @@ Records and transcribes lectures in real time with AI-generated summaries. Never
 **[Notion AI](https://usefuturestack.com/tools/notion-ai)** — Freemium  
 AI-powered workspace for notes, study plans, and knowledge organization. Students who already use Notion get a significant upgrade with the AI layer built in.
 
+**[ReMynd](https://remyndai.com/)** — Freemium  
+macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
+
 **[Julius AI](https://usefuturestack.com/tools/julius-ai)** — Freemium  
 AI data analysis tool for spreadsheets, statistics, and research data. Useful for students in economics, science, or any course that involves datasets and charts.
 
