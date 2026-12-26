@@ -71,6 +71,9 @@ Better than Google for research questions. Answers with sources so you can verif
 
 ---
 
+**[Seb AI](https://sebaioffical.lovable.app)** — Free
+Free AI chat assistant with S-series models and an API, no sign-up needed.
+
 ## Coding and Technical Subjects
 
 **[Replit AI](https://usefuturestack.com/tools/replit-ai)** — Freemium  
